@@ -11,3 +11,10 @@ Each operator must return the result and have a different colour scheme.
 3. the user is given a list of options at the beginning, they can then use numbers to input their choice, the program would likely repeat until closed with a certain input.
 
 option 3 is the most suitable for this project.
+
+## Input Validation
+
+The program must prevent the user from entering anything other than a valid input.
+valid inputs are integers for multi-choice selections and doubles for math inputs
+must reject strings, arrays, null and empty.
+
